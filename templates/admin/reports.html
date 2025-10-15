@@ -1,0 +1,28 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>{{ title }}</h1>
+
+<div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+  <div>
+    <h2>📅 Дневной отчёт</h2>
+    <p><b>Дата:</b> {{ daily.date }}</p>
+    <p><b>Заказы:</b> {{ daily.orders }}</p>
+    <p><b>Выручка:</b> {{ daily.income }} сом</p>
+  </div>
+
+  <div>
+    <h2>📆 Недельный отчёт</h2>
+    <p><b>Период:</b> {{ weekly.start_date }} — {{ weekly.end_date }}</p>
+    <p><b>Заказы:</b> {{ weekly.orders }}</p>
+    <p><b>Выручка:</b> {{ weekly.income }} сом</p>
+  </div>
+
+  <div>
+    <h2>📈 Месячный отчёт</h2>
+    <p><b>Месяц:</b> {{ monthly.month }}</p>
+    <p><b>Заказы:</b> {{ monthly.orders }}</p>
+    <p><b>Выручка:</b> {{ monthly.income }} сом</p>
+  </div>
+</div>
+
+{% endblock %}
